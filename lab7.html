@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tribute Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* navbar */
+        .nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* header */
+        .header {
+            text-align: center;
+            background-color: #ddd;
+            padding: 20px;
+        }
+
+        /* layout */
+        .main {
+            display: flex;
+            padding: 15px;
+        }
+
+        .left {
+            width: 30%;
+            padding: 10px;
+            background-color: #eee;
+        }
+
+        .right {
+            width: 70%;
+            padding: 10px;
+        }
+
+        img {
+            width: 100%;
+            border: 2px solid black;
+        }
+
+        .box {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+        }
+
+        .footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">Bio</a>
+        <a href="#">Work</a>
+    </div>
+
+    <!-- header -->
+    <div class="header">
+        <h1>APJ Abdul Kalam</h1>
+        <p>Missile Man of India</p>
+    </div>
+
+    <!-- main section -->
+    <div class="main">
+
+        <!-- left side -->
+        <div class="left">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/A._P._J._Abdul_Kalam.jpg">
+
+            <div class="box">
+                <h3>Details</h3>
+                <p>Born: 1931</p>
+                <p>Field: Science</p>
+            </div>
+        </div>
+
+        <!-- right side -->
+        <div class="right">
+
+            <div class="box">
+                <h2>About</h2>
+                <p>
+                    APJ Abdul Kalam was a great scientist and also served as the President of India.
+                    He is known for his contribution in missile technology.
+                </p>
+            </div>
+
+            <div class="box">
+                <h2>Achievements</h2>
+                <ul>
+                    <li>Bharat Ratna award</li>
+                    <li>Worked on missile projects</li>
+                    <li>Inspired many students</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+        <p>Simple Tribute Page</p>
+    </div>
+
+</body>
+</html>
